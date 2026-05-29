@@ -1,0 +1,6 @@
+{
+  "name": "Sample Blog Website",
+  "description": "A beautifully crafted personal blog website featuring category filtering, detailed article views, reading time estimators, and a persistent draft creation interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
